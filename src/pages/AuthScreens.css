@@ -1,0 +1,162 @@
+.auth-screen {
+  flex: 1;
+  background: #fff;
+  min-height: 667px;
+}
+
+.auth-content {
+  padding: 40px 24px 32px;
+}
+
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1B1B1B;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.auth-subtitle {
+  font-size: 13px;
+  color: #6B6B6B;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+.field {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.field-label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background: #fff;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6C25FF;
+  z-index: 1;
+}
+
+.required {
+  color: #FF3B5C;
+}
+
+.field-input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #D6D6D6;
+  border-radius: 4px;
+  padding: 0 14px;
+  font-size: 14px;
+  color: #1B1B1B;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.field-input:focus {
+  border-color: #6C25FF;
+}
+
+.field-input::placeholder {
+  color: #B0B0B0;
+}
+
+.radio-field {
+  margin-bottom: 32px;
+}
+
+.radio-field > .field-label {
+  position: static;
+  display: block;
+  background: none;
+  padding: 0;
+  margin-bottom: 12px;
+  color: #1B1B1B;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.radio-group {
+  display: flex;
+  gap: 28px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #1B1B1B;
+  cursor: pointer;
+}
+
+.radio-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #B0B0B0;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.radio-circle.checked {
+  border-color: #6C25FF;
+}
+
+.radio-circle.checked::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #6C25FF;
+}
+
+.btn-submit {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.btn-submit-large {
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.btn-active {
+  background: #6C25FF;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-active:active {
+  opacity: 0.85;
+}
+
+.btn-disabled {
+  background: #C7C7C7;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.btn-disabled-light {
+  background: #C9A9FF;
+  color: #fff;
+  cursor: pointer;
+}
